@@ -1,0 +1,43 @@
+body {
+  background-color: rgba(245, 136, 154, 0.891);
+  border: 10px solid black;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+header {
+  background-color: white;
+  padding: 20px;
+  margin: 20px auto;
+  width: 60%;
+  border-radius: 10px;
+}
+
+.habilidade {
+ display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 50%;
+  margin: 30px auto;
+}
+
+.habilidade img {
+   width: 80px;
+  border-radius: 10px;
+}
+
+.habilidade p {
+  max-width: 400px;
+  text-align: justify;
+  margin: 0;
+}
+footer {
+  background-color: white;
+  padding: 15px;
+  margin-top: 30px;
+  border-top: 2px solid black;
+  text-align: center;
+   margin: 5px 0;
+  font-size: 14px;
+}
